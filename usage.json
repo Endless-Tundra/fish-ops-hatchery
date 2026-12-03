@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-02T19:27:34.372208+00:00",
+  "updated_at": "2026-12-03T23:02:29.678865+00:00",
   "source": "live-gcp-usage-stats",
   "metrics": {
     "cloud_run": {
-      "requests": 18956,
-      "vcpu_seconds": 16283,
-      "display": "~18,956 requests & 16,283 vCPU-sec"
+      "requests": 18424,
+      "vcpu_seconds": 15825,
+      "display": "~18,424 requests & 15,825 vCPU-sec"
     },
     "artifact_registry": {
       "total_size_mb": 306.4,
@@ -18,9 +18,9 @@
       "display": "0.032 GB across all buckets"
     },
     "logging_monitoring": {
-      "ingested_gb": 0.0323,
+      "ingested_gb": 0.0297,
       "free_tier_limit_gb": 50,
-      "display": "0.0323 GiB ingested this month"
+      "display": "0.0297 GiB ingested this month"
     }
   }
 }
