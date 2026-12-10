@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-09T08:49:58.935250+00:00",
+  "updated_at": "2026-12-10T12:19:47.239432+00:00",
   "source": "live-gcp-usage-stats",
   "metrics": {
     "cloud_run": {
-      "requests": 26947,
-      "vcpu_seconds": 16602,
-      "display": "~26,947 requests & 16,602 vCPU-sec"
+      "requests": null,
+      "vcpu_seconds": null,
+      "display": "unavailable (check Cloud Monitoring API is enabled / permissions)"
     },
     "artifact_registry": {
-      "total_size_mb": 306.4,
+      "total_size_mb": null,
       "free_tier_limit_mb": 500,
-      "display": "306.4 MB across 2 repositories"
+      "display": "unavailable (check gcloud auth / permissions)"
     },
     "cloud_storage": {
       "total_size_gb": 0.032,
@@ -18,9 +18,9 @@
       "display": "0.032 GB across all buckets"
     },
     "logging_monitoring": {
-      "ingested_gb": 0.0397,
+      "ingested_gb": null,
       "free_tier_limit_gb": 50,
-      "display": "0.0397 GiB ingested this month"
+      "display": "unavailable (see Monitoring API error above)"
     }
   }
 }
