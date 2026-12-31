@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T04:22:55.502926+00:00",
+  "updated_at": "2026-12-31T04:33:46.090581+00:00",
   "source": "live-gcp-usage-stats",
   "metrics": {
     "cloud_run": {
